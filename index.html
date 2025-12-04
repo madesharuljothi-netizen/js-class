@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>javascript class</h2>
+    <p id="student1"></p>
+    <p id="student2"></p>
+
+    <script>
+        class student {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+            age() {
+                return new Date().getFullYear() - this.year;
+            }
+        }
+
+        const student1 = new student("Madesh", 2014);
+        const student2 = new student("caleb", 2018);
+
+        document.getElementById("student1").innerHTML =
+            `My name is ${student1.name},${student1.year}`
+
+        document.getElementById("student2").innerHTML =
+            `My name is ${student2.name},${student2.year}`
+
+
+
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>
